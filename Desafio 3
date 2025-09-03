@@ -1,0 +1,28 @@
+Como pedir ajuda para uma IA
+
+Escreva um código em C# que implemente uma classe chamada ReservaHotel para gerenciar reservas de hotel.
+A classe deve contemplar os seguintes requisitos:
+
+Atributos iniciais: número do quarto fixo 305, preço por noite R$200,00 e número de hóspedes 2.
+
+Encapsulamento: permitir acessar e modificar os dados da reserva através de propriedades.
+
+Validação: garantir que o preço por noite e o número de hóspedes sejam sempre valores positivos.
+
+Método de cálculo: incluir um método que calcule o custo total da estadia (preço por noite * número de noites).
+
+Comentários no código: explique cada parte de forma didática.
+
+Boas práticas de POO: utilize construtor, encapsulamento e organização clara do código.
+
+No final, escreva também um programa principal (Main) que:
+
+Crie uma reserva com os dados informados.
+
+Exiba os dados da reserva.
+
+Modifique algum valor válido (ex.: preço ou número de hóspedes).
+
+Exiba os dados atualizados.
+
+Calcule e mostre o custo total para 5 noites.
